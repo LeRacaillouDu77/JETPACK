@@ -1,0 +1,21 @@
+var searchData=
+[
+  ['send_5fdata_0',['send_data',['../classServer.html#ac1b84ce2f204461a2ee5845cfa39be22',1,'Server']]],
+  ['send_5felement_1',['send_element',['../classServer.html#aca94e5ddfece7a53ea6d8b1f532f7021',1,'Server']]],
+  ['sendinput_2',['sendInput',['../classClient.html#ae8dadd70a1fae8e6a57e3a2e55fd0ffa',1,'Client']]],
+  ['sendnotready_3',['sendNotReady',['../classClient.html#a757b8d03e6d87cecfdffdeb4e95f9dbc',1,'Client']]],
+  ['sendready_4',['sendReady',['../classClient.html#ac0b8b72d2038c04ec331c2a7e327fc36',1,'Client']]],
+  ['server_5',['Server',['../classServer.html#a353c3658ab9f5b9e8f183298474a5b4f',1,'Server']]],
+  ['set_5fdisplay_5fmenu_6',['set_display_menu',['../classClient.html#add45c3ada87f7942b819ddca1d598591',1,'Client']]],
+  ['setalive_7',['setAlive',['../classPlayerInfo.html#ab6bf20a237dfcae04b0af095cfbdf9e0',1,'PlayerInfo']]],
+  ['setjetpackactive_8',['setJetpackActive',['../classPlayerInfo.html#a2c8b1ed5994d5499ceaf54f80e4dd02c',1,'PlayerInfo']]],
+  ['setscore_9',['setScore',['../classPlayerInfo.html#aa43d96478699b598b91a97cbfcda5d6f',1,'PlayerInfo']]],
+  ['setup_5fbackground_10',['setup_background',['../classGame.html#a20fc068107e2b5c6cc8a15a7ab370a6b',1,'Game']]],
+  ['setup_5fmenu_11',['setup_menu',['../classGame.html#ab4641cdcc9eb3a748209d9138c4fd89a',1,'Game']]],
+  ['setup_5fplayer_12',['setup_player',['../classGame.html#aaa14a98d6bfdc6a90a5acc2f85670585',1,'Game']]],
+  ['setup_5ftext_13',['setup_text',['../classGame.html#ac3cf718a2e474c7b1ed9047c9a54eb7a',1,'Game']]],
+  ['setup_5ftexture_14',['setup_texture',['../classGame.html#a8fcf9ad1c611e3f09a2ae94d519dcd20',1,'Game']]],
+  ['setvelocity_15',['setVelocity',['../classPlayerInfo.html#af0137f3225746ab61a5b94fe2b9134df',1,'PlayerInfo']]],
+  ['sety_16',['setY',['../classPlayerInfo.html#a79cd1921766d15ecff91a73d57e1258a',1,'PlayerInfo']]],
+  ['stop_17',['stop',['../classClient.html#a9e827b82efa67d7e334dcdde36d7ea87',1,'Client']]]
+];

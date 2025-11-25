@@ -1,0 +1,11 @@
+<map id="Game::draw_menu" name="Game::draw_menu">
+<area shape="rect" id="node1" title=" " alt="" coords="5,181,137,207"/>
+<area shape="rect" id="node2" href="$classGame.html#ab3146d6d5b9ef30503e7e76b2a181668" title=" " alt="" coords="185,132,356,157"/>
+<area shape="rect" id="node8" href="$classGame.html#adb09d5ee6b1824d32da794ec9f6ef7b2" title=" " alt="" coords="201,205,341,231"/>
+<area shape="rect" id="node3" href="$classClient.html#a0a46b7764be2af5e8407cdc9453e6618" title=" " alt="" coords="414,5,545,31"/>
+<area shape="rect" id="node4" href="$classClient.html#af894f40dcc40512f99861cc418df3f3f" title=" " alt="" coords="603,156,733,181"/>
+<area shape="rect" id="node5" href="$classClient.html#a757b8d03e6d87cecfdffdeb4e95f9dbc" title=" " alt="" coords="404,107,555,132"/>
+<area shape="rect" id="node6" href="$classClient.html#ac0b8b72d2038c04ec331c2a7e327fc36" title=" " alt="" coords="414,156,545,181"/>
+<area shape="rect" id="node7" href="$classClient.html#a9e827b82efa67d7e334dcdde36d7ea87" title=" " alt="" coords="435,205,524,231"/>
+<area shape="rect" id="node9" href="$classGame.html#ac3cf718a2e474c7b1ed9047c9a54eb7a" title=" " alt="" coords="416,255,543,280"/>
+</map>

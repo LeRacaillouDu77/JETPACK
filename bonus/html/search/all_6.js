@@ -1,0 +1,21 @@
+var searchData=
+[
+  ['game_0',['Game',['../classGame.html#a60d627cfe2219fdf58ad50d7236c7373',1,'Game::Game()'],['../classGame.html',1,'Game']]],
+  ['game_2ehpp_1',['game.hpp',['../game_8hpp.html',1,'']]],
+  ['game_5flaunch_2',['game_launch',['../classServer.html#a32b30bebe05e3b16e06b470f75feaa78',1,'Server']]],
+  ['game_5fover_2ecpp_3',['game_over.cpp',['../game__over_8cpp.html',1,'']]],
+  ['gest_5fclients_5fdata_2ecpp_4',['gest_clients_data.cpp',['../gest__clients__data_8cpp.html',1,'']]],
+  ['gest_5fmessages_2ecpp_5',['gest_messages.cpp',['../gest__messages_8cpp.html',1,'']]],
+  ['get_5fclientid_6',['get_clientId',['../classClient.html#a0a46b7764be2af5e8407cdc9453e6618',1,'Client']]],
+  ['get_5fclients_5fdata_7',['get_clients_data',['../classServer.html#a2264b1c1532b471bf21ff0fb68737396',1,'Server']]],
+  ['get_5fdead_5fplayer_5fid_8',['get_dead_player_id',['../classClient.html#a5431e19e21b9bd81c8df19e4505861c1',1,'Client']]],
+  ['get_5felements_9',['get_elements',['../classClient.html#aabf4f8664cf406468b1595041059da4c',1,'Client']]],
+  ['get_5fplayer_5fscore_10',['get_player_score',['../classClient.html#a45507f917d33b413316185e4ecd13e99',1,'Client']]],
+  ['get_5fplayers_11',['get_players',['../classClient.html#af894f40dcc40512f99861cc418df3f3f',1,'Client']]],
+  ['get_5fpos_5fbackground_12',['get_pos_background',['../classClient.html#a6f5ada0262041e58a50d8b0e3db71c90',1,'Client']]],
+  ['getheight_13',['getHeight',['../classPlayerInfo.html#a7743711cbe06de58ca9c7a4561691dca',1,'PlayerInfo']]],
+  ['getscore_14',['getScore',['../classPlayerInfo.html#a62954032f94f5e56203f6f4556070c5f',1,'PlayerInfo']]],
+  ['getvelocity_15',['getVelocity',['../classPlayerInfo.html#a8e93b00ed1be0d8403068111fccd640b',1,'PlayerInfo']]],
+  ['getwidth_16',['getWidth',['../classPlayerInfo.html#a53fd914f25dd30a19b5112d505a77251',1,'PlayerInfo']]],
+  ['gety_17',['getY',['../classClient.html#aaa50689e0919424ad798a5217a5d3fdb',1,'Client::getY()'],['../classPlayerInfo.html#acc1e80918aab2b8fe59e28cb373675da',1,'PlayerInfo::getY()']]]
+];
