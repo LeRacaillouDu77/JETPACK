@@ -133,4 +133,5 @@ Cette documentation est particulièrement utile si vous souhaitez comprendre le 
 
 ## Auteurs
 
-- PREVOST
+- Yanis PREVOST
+- Anthony COLOMBANI-GAILLEUR
